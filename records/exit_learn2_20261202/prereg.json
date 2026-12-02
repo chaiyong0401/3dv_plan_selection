@@ -1,0 +1,20 @@
+{
+ "study": "exit_learn2_20261202",
+ "frozen_before_execution": true,
+ "robot_command_sent": false,
+ "origin": "follow-up of exit_learn_20261202 (NOT_SHOWN, 3 of 4 passed; the 0.5 threshold marked too few candidates). User said go on option 1: a new preregistered threshold tested on data not used before.",
+ "change_from_exit_learn": "only the threshold: a candidate is a recovery candidate when its predicted stall-exit probability is >= the stall-exit rate of the fit set (PB = better than the average executed candidate in a stall). Input, label, model unchanged.",
+ "data_not_used_before": {
+  "sim": "fit = 4070 Q400B records seed 20260921 (as before). Test = 5090 Q400B records of lat_dict_sim_20261202, seeds 20260922 and 20260923 (400 episodes). Limit: same initial conditions as the earlier evaluation, different machine and trajectories. DICT arm reported only.",
+  "real": "fit = all 158 random-collection runs (d1201). Test = robot runs rr_q1_my_armed (98) and rr_q525_my_armed (35), arms Q1 and R1 pooled, runs stopped for a reason other than leaving the allowed box excluded. Reported per arm as well."
+ },
+ "criteria_primary_PB_on_test": {
+  "R2_real_leave": "gate open, low, at the wrong socket: share of lifting candidates flagged >= 0.70 AND lift rate among flagged >= 2 x among unflagged",
+  "R3_real_outcome": "gate open: executions of a flagged candidate >= 15 and insertion within 300 steps >= 2 x after an unflagged one",
+  "S3_sim_outcome": "gate open: executions of a flagged candidate >= 15 and insertion within 150 steps >= 2 x after an unflagged one",
+  "S4_sim_moving": "moving: the executed candidate is flagged in <= 10 % of decisions"
+ },
+ "reported_only": ["P50 and own through the same tables", "L AUC on the test sets", "flagged share, none-flagged share", "real per arm (Q1 / R1)", "sim DICT arm", "real moving executed-flagged rate"],
+ "verdict": "LEARNED_OK if all four pass for PB; otherwise NOT_SHOWN. No further threshold variants on these data. If NOT_SHOWN: go to option B (opposite of the previous command) as agreed.",
+ "prediction_by_assistant": {"R2": "pass", "R3": "fail", "S3": "pass", "S4": "fail (a base-rate threshold marks too many candidates while moving)", "verdict": "NOT_SHOWN"}
+}

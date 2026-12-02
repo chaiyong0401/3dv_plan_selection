@@ -1,0 +1,425 @@
+{
+ "study": "exit_learn2_20261202",
+ "robot_command_sent": false,
+ "sim": {
+  "Q400B": {
+   "files": 16,
+   "learn": {
+    "fit_samples": 1657,
+    "threshold_base_rate": 0.219,
+    "test_samples": 3391,
+    "test_exit_rate": 0.219,
+    "L_auc": 0.823
+   },
+   "decisions": 8538,
+   "moving": {
+    "PB": {
+     "decisions": 5104,
+     "flagged_share": 0.216,
+     "none_flagged": 0.586,
+     "executed_flagged": 990,
+     "executed_flagged_rate": 0.194,
+     "ins_flagged": 0.396,
+     "ins_other": 0.419
+    },
+    "P50": {
+     "decisions": 5104,
+     "flagged_share": 0.102,
+     "none_flagged": 0.764,
+     "executed_flagged": 426,
+     "executed_flagged_rate": 0.083,
+     "ins_flagged": 0.38,
+     "ins_other": 0.418
+    },
+    "own": {
+     "decisions": 5104,
+     "flagged_share": 0.178,
+     "none_flagged": 0.667,
+     "executed_flagged": 707,
+     "executed_flagged_rate": 0.139,
+     "ins_flagged": 0.347,
+     "ins_other": 0.426
+    }
+   },
+   "open": {
+    "PB": {
+     "decisions": 2649,
+     "flagged_share": 0.257,
+     "none_flagged": 0.43,
+     "executed_flagged": 671,
+     "executed_flagged_rate": 0.253,
+     "ins_flagged": 0.35,
+     "ins_other": 0.2
+    },
+    "P50": {
+     "decisions": 2649,
+     "flagged_share": 0.091,
+     "none_flagged": 0.705,
+     "executed_flagged": 384,
+     "executed_flagged_rate": 0.145,
+     "ins_flagged": 0.417,
+     "ins_other": 0.208
+    },
+    "own": {
+     "decisions": 2649,
+     "flagged_share": 0.185,
+     "none_flagged": 0.486,
+     "executed_flagged": 771,
+     "executed_flagged_rate": 0.291,
+     "ins_flagged": 0.429,
+     "ins_other": 0.159
+    }
+   },
+   "versus_own_open": {
+    "PB": {
+     "kappa": 0.317,
+     "own_recall": 0.553
+    },
+    "P50": {
+     "kappa": 0.532,
+     "own_recall": 0.439
+    }
+   }
+  },
+  "DICT": {
+   "files": 16,
+   "learn": {
+    "fit_samples": 1657,
+    "threshold_base_rate": 0.219,
+    "test_samples": 3356,
+    "test_exit_rate": 0.229,
+    "L_auc": 0.827
+   },
+   "decisions": 8855,
+   "moving": {
+    "PB": {
+     "decisions": 5454,
+     "flagged_share": 0.212,
+     "none_flagged": 0.601,
+     "executed_flagged": 1081,
+     "executed_flagged_rate": 0.198,
+     "ins_flagged": 0.364,
+     "ins_other": 0.375
+    },
+    "P50": {
+     "decisions": 5454,
+     "flagged_share": 0.102,
+     "none_flagged": 0.768,
+     "executed_flagged": 496,
+     "executed_flagged_rate": 0.091,
+     "ins_flagged": 0.347,
+     "ins_other": 0.376
+    },
+    "own": {
+     "decisions": 5454,
+     "flagged_share": 0.187,
+     "none_flagged": 0.658,
+     "executed_flagged": 1009,
+     "executed_flagged_rate": 0.185,
+     "ins_flagged": 0.28,
+     "ins_other": 0.394
+    }
+   },
+   "open": {
+    "PB": {
+     "decisions": 2589,
+     "flagged_share": 0.258,
+     "none_flagged": 0.441,
+     "executed_flagged": 665,
+     "executed_flagged_rate": 0.257,
+     "ins_flagged": 0.338,
+     "ins_other": 0.167
+    },
+    "P50": {
+     "decisions": 2589,
+     "flagged_share": 0.093,
+     "none_flagged": 0.712,
+     "executed_flagged": 388,
+     "executed_flagged_rate": 0.15,
+     "ins_flagged": 0.389,
+     "ins_other": 0.179
+    },
+    "own": {
+     "decisions": 2589,
+     "flagged_share": 0.198,
+     "none_flagged": 0.467,
+     "executed_flagged": 796,
+     "executed_flagged_rate": 0.307,
+     "ins_flagged": 0.374,
+     "ins_other": 0.138
+    }
+   },
+   "versus_own_open": {
+    "PB": {
+     "kappa": 0.311,
+     "own_recall": 0.535
+    },
+    "P50": {
+     "kappa": 0.518,
+     "own_recall": 0.425
+    }
+   }
+  },
+  "pass": {
+   "PB": {
+    "S3": false,
+    "S4": false
+   },
+   "P50": {
+    "S3": true,
+    "S4": true
+   },
+   "own": {
+    "S3": true,
+    "S4": false
+   }
+  }
+ },
+ "real": {
+  "fit_decisions": 7920,
+  "test_runs": 129,
+  "learn": {
+   "fit_samples": 2706,
+   "threshold_base_rate": 0.188,
+   "test_samples": 2324,
+   "test_exit_rate": 0.24,
+   "L_auc": 0.602
+  },
+  "decisions": 6815,
+  "moving": {
+   "PB": {
+    "decisions": 4472,
+    "flagged_share": 0.402,
+    "none_flagged": 0.192,
+    "executed_flagged": 1518,
+    "executed_flagged_rate": 0.339,
+    "ins_flagged": 0.387,
+    "ins_other": 0.372
+   },
+   "P50": {
+    "decisions": 4472,
+    "flagged_share": 0.026,
+    "none_flagged": 0.879,
+    "executed_flagged": 75,
+    "executed_flagged_rate": 0.017,
+    "ins_flagged": 0.36,
+    "ins_other": 0.377
+   },
+   "own": {
+    "decisions": 4472,
+    "flagged_share": 0.151,
+    "none_flagged": 0.636,
+    "executed_flagged": 9,
+    "executed_flagged_rate": 0.002,
+    "ins_flagged": 0.0,
+    "ins_other": 0.378
+   }
+  },
+  "open": {
+   "PB": {
+    "decisions": 756,
+    "flagged_share": 0.438,
+    "none_flagged": 0.114,
+    "executed_flagged": 342,
+    "executed_flagged_rate": 0.452,
+    "ins_flagged": 0.108,
+    "ins_other": 0.043
+   },
+   "P50": {
+    "decisions": 756,
+    "flagged_share": 0.042,
+    "none_flagged": 0.803,
+    "executed_flagged": 43,
+    "executed_flagged_rate": 0.057,
+    "ins_flagged": 0.349,
+    "ins_other": 0.056
+   },
+   "own": {
+    "decisions": 756,
+    "flagged_share": 0.191,
+    "none_flagged": 0.591,
+    "executed_flagged": 309,
+    "executed_flagged_rate": 0.409,
+    "ins_flagged": 0.11,
+    "ins_other": 0.047
+   }
+  },
+  "versus_own_open": {
+   "PB": {
+    "kappa": 0.081,
+    "own_recall": 0.536
+   },
+   "P50": {
+    "kappa": 0.179,
+    "own_recall": 0.144
+   }
+  },
+  "open_wrong_low": {
+   "PB": {
+    "decisions": 588,
+    "runs": 60,
+    "flagged_share": 0.456,
+    "lift_share": 0.158,
+    "lift_recall": 0.919,
+    "lift_rate_flagged": 0.319,
+    "lift_rate_unflagged": 0.023
+   },
+   "P50": {
+    "decisions": 588,
+    "runs": 60,
+    "flagged_share": 0.046,
+    "lift_share": 0.158,
+    "lift_recall": 0.217,
+    "lift_rate_flagged": 0.751,
+    "lift_rate_unflagged": 0.13
+   },
+   "own": {
+    "decisions": 588,
+    "runs": 60,
+    "flagged_share": 0.196,
+    "lift_share": 0.158,
+    "lift_recall": 0.618,
+    "lift_rate_flagged": 0.498,
+    "lift_rate_unflagged": 0.075
+   }
+  },
+  "by_arm": {
+   "Q1": {
+    "open": {
+     "PB": {
+      "decisions": 389,
+      "flagged_share": 0.495,
+      "none_flagged": 0.09,
+      "executed_flagged": 176,
+      "executed_flagged_rate": 0.452,
+      "ins_flagged": 0.085,
+      "ins_other": 0.023
+     },
+     "P50": {
+      "decisions": 389,
+      "flagged_share": 0.047,
+      "none_flagged": 0.766,
+      "executed_flagged": 21,
+      "executed_flagged_rate": 0.054,
+      "ins_flagged": 0.381,
+      "ins_other": 0.033
+     },
+     "own": {
+      "decisions": 389,
+      "flagged_share": 0.218,
+      "none_flagged": 0.537,
+      "executed_flagged": 180,
+      "executed_flagged_rate": 0.463,
+      "ins_flagged": 0.061,
+      "ins_other": 0.043
+     }
+    },
+    "open_wrong_low": {
+     "PB": {
+      "decisions": 370,
+      "runs": 27,
+      "flagged_share": 0.492,
+      "lift_share": 0.189,
+      "lift_recall": 0.917,
+      "lift_rate_flagged": 0.351,
+      "lift_rate_unflagged": 0.031
+     },
+     "P50": {
+      "decisions": 370,
+      "runs": 27,
+      "flagged_share": 0.042,
+      "lift_share": 0.189,
+      "lift_recall": 0.188,
+      "lift_rate_flagged": 0.843,
+      "lift_rate_unflagged": 0.16
+     },
+     "own": {
+      "decisions": 370,
+      "runs": 27,
+      "flagged_share": 0.212,
+      "lift_share": 0.189,
+      "lift_recall": 0.512,
+      "lift_rate_flagged": 0.457,
+      "lift_rate_unflagged": 0.117
+     }
+    }
+   },
+   "R1": {
+    "open": {
+     "PB": {
+      "decisions": 367,
+      "flagged_share": 0.377,
+      "none_flagged": 0.139,
+      "executed_flagged": 166,
+      "executed_flagged_rate": 0.452,
+      "ins_flagged": 0.133,
+      "ins_other": 0.065
+     },
+     "P50": {
+      "decisions": 367,
+      "flagged_share": 0.037,
+      "none_flagged": 0.842,
+      "executed_flagged": 22,
+      "executed_flagged_rate": 0.06,
+      "ins_flagged": 0.318,
+      "ins_other": 0.081
+     },
+     "own": {
+      "decisions": 367,
+      "flagged_share": 0.163,
+      "none_flagged": 0.649,
+      "executed_flagged": 129,
+      "executed_flagged_rate": 0.351,
+      "ins_flagged": 0.178,
+      "ins_other": 0.05
+     }
+    },
+    "open_wrong_low": {
+     "PB": {
+      "decisions": 218,
+      "runs": 33,
+      "flagged_share": 0.394,
+      "lift_share": 0.106,
+      "lift_recall": 0.927,
+      "lift_rate_flagged": 0.249,
+      "lift_rate_unflagged": 0.013
+     },
+     "P50": {
+      "decisions": 218,
+      "runs": 33,
+      "flagged_share": 0.052,
+      "lift_share": 0.106,
+      "lift_recall": 0.303,
+      "lift_rate_flagged": 0.622,
+      "lift_rate_unflagged": 0.078
+     },
+     "own": {
+      "decisions": 218,
+      "runs": 33,
+      "flagged_share": 0.17,
+      "lift_share": 0.106,
+      "lift_recall": 0.938,
+      "lift_rate_flagged": 0.584,
+      "lift_rate_unflagged": 0.008
+     }
+    }
+   }
+  },
+  "pass": {
+   "PB": {
+    "R2": true,
+    "R3": true
+   },
+   "P50": {
+    "R2": false,
+    "R3": true
+   },
+   "own": {
+    "R2": false,
+    "R3": true
+   }
+  }
+ },
+ "verdict_primary_PB": "NOT_SHOWN",
+ "reported_P50": "NOT_SHOWN"
+}
