@@ -1,0 +1,119 @@
+{
+ "study": "lat_dict_sim_20261202",
+ "computer": "5090 (AMEND2)",
+ "sanity_4070_Q400B_success": "475 / 600",
+ "robot_command_sent": false,
+ "DICT": {
+  "n": 600,
+  "success": 459,
+  "success_rate": 0.765,
+  "time_success_only_s": 13.43
+ },
+ "Q400B": {
+  "n": 600,
+  "success": 482,
+  "success_rate": 0.8033,
+  "time_success_only_s": 14.01
+ },
+ "per_seed": {
+  "20260921": {
+   "DICT": {
+    "n": 200,
+    "success": 157,
+    "success_rate": 0.785,
+    "time_success_only_s": 13.67
+   },
+   "Q400B": {
+    "n": 200,
+    "success": 164,
+    "success_rate": 0.82,
+    "time_success_only_s": 14.32
+   }
+  },
+  "20260922": {
+   "DICT": {
+    "n": 200,
+    "success": 156,
+    "success_rate": 0.78,
+    "time_success_only_s": 13.66
+   },
+   "Q400B": {
+    "n": 200,
+    "success": 163,
+    "success_rate": 0.815,
+    "time_success_only_s": 14.22
+   }
+  },
+  "20260923": {
+   "DICT": {
+    "n": 200,
+    "success": 146,
+    "success_rate": 0.73,
+    "time_success_only_s": 12.93
+   },
+   "Q400B": {
+    "n": 200,
+    "success": 155,
+    "success_rate": 0.775,
+    "time_success_only_s": 13.45
+   }
+  }
+ },
+ "flip": {
+  "DICT": {
+   "n": 297,
+   "success": 184,
+   "success_rate": 0.6195,
+   "time_success_only_s": 21.09
+  },
+  "Q400B": {
+   "n": 297,
+   "success": 205,
+   "success_rate": 0.6902,
+   "time_success_only_s": 21.64
+  }
+ },
+ "nonflip": {
+  "DICT": {
+   "n": 303,
+   "success": 275,
+   "success_rate": 0.9076,
+   "time_success_only_s": 8.31
+  },
+  "Q400B": {
+   "n": 303,
+   "success": 277,
+   "success_rate": 0.9142,
+   "time_success_only_s": 8.36
+  }
+ },
+ "success_DICT_minus_Q400B": [
+  -0.0383,
+  -0.0583,
+  -0.0183
+ ],
+ "both_success_episodes": 452,
+ "time_both_success_s": {
+  "DICT": 13.29,
+  "Q400B": 13.19,
+  "diff": [
+   0.0928,
+   -0.0538,
+   0.2563
+  ],
+  "limit_10pct": 1.32
+ },
+ "mask": {
+  "DICT": {
+   "evid_sup": 0.0233,
+   "flagged_by_dictionary": 0.0329,
+   "flagged_by_distance": 0.0878
+  },
+  "Q400B": {
+   "evid_sup": 0.032,
+   "flagged_by_dictionary": 0.0311,
+   "flagged_by_distance": 0.0815
+  }
+ },
+ "verdict": "WORSE"
+}
