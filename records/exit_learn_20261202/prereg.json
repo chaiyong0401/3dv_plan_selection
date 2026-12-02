@@ -1,0 +1,27 @@
+{
+ "study": "exit_learn_20261202",
+ "frozen_before_execution": true,
+ "robot_command_sent": false,
+ "origin": "user 2026-12-02: the switch definition differs per task; use the latent to separate attempt and recovery modes. Option A proposed by the assistant, user said go.",
+ "question": "Can the recovery candidates be defined by one task-agnostic recipe: learn, from the stall signal alone, which latent displacement from the stalled plan ends the stall, and mark those candidates?",
+ "data": "existing records only, CPU. Sim keyed USB Q400B (~/mcy/data/sim_usb_4070_20261201, 600 episodes): fit on the lowest seed, evaluate on the other two. Real MS random collection (d1201, 158 runs): fit on even runs, evaluate on odd runs. Real latents = ridge map from recorded plans (lat_opp bridge, kappa 0.986).",
+ "recipe_same_for_both_tasks": {
+  "sample": "a decision in a stall (stall count >= 1, includes gate open) with an executed candidate and a previous chosen plan",
+  "input": "d = latent(executed candidate) - latent(previous chosen plan), 128 numbers, standardised",
+  "label": "stall ended = no stall at the next decision (or insertion before it). No task label, no lift / socket label.",
+  "model": "logistic regression, C 0.1",
+  "flag P50 (primary)": "candidate i is a recovery candidate when the predicted probability for d_i is >= 0.5",
+  "flag TOP4 (secondary)": "the 4 of 16 candidates with the highest predicted probability"
+ },
+ "criteria_primary_P50_on_evaluation_split": {
+  "L_signal": "AUC of the prediction for executed candidates in a stall >= 0.65 in both tasks; reported, not part of the verdict",
+  "R2_real_leave": "gate open, low, at the wrong socket: share of lifting candidates (recorded, first-12-step mean z > 0.06) that are flagged >= 0.70 AND lift rate among flagged >= 2 x among unflagged",
+  "R3_real_outcome": "gate open: executions of a flagged candidate >= 15 and insertion within 300 steps >= 2 x after an unflagged one",
+  "S3_sim_outcome": "gate open: executions of a flagged candidate >= 15 and insertion within 150 steps >= 2 x after an unflagged one",
+  "S4_sim_moving": "moving: the executed candidate is flagged in <= 10 % of decisions"
+ },
+ "reported_only": ["own rule through the same tables on the same split", "flagged share moving / open", "kappa and recall against own", "real moving executed-flagged rate", "base rate of the label", "TOP4 through the same criteria"],
+ "verdict": "LEARNED_OK if R2, R3, S3, S4 all pass for P50; otherwise NOT_SHOWN. Thresholds are not changed after the result. If NOT_SHOWN the agreed fallback is option B (opposite of the previous command) as the unified definition.",
+ "limits_known_before": ["sim executions come from the Q400B closed loop (own-flagged candidates are not executed while the gate is closed), so the fit sees a biased set", "real fit set is small (about half of 2,700 stalled decisions)", "one model per task with the same recipe, not one shared model", "overlap with Q is not tested here"],
+ "prediction_by_assistant": {"L": "pass both", "R2": "pass", "R3": "fail (1.5 to 1.9 x)", "S3": "pass", "S4": "fail", "verdict": "NOT_SHOWN"}
+}
