@@ -1,0 +1,252 @@
+{
+ "study": "ctx_mode_20261202 SIM",
+ "robot_command_sent": false,
+ "context": {
+  "candidates": 29232,
+  "switch_flag_share": 0.363,
+  "by_k": {
+   "2": {
+    "silhouette": 0.673,
+    "best_kappa_with_switch_flag": 0.147,
+    "flag_rate_in_it": 0.94,
+    "its_share": 0.048,
+    "mean_command_per_cluster": [
+     [
+      -0.077,
+      -0.189,
+      0.482,
+      0.077,
+      -0.006,
+      0.54
+     ],
+     [
+      -0.11,
+      -0.192,
+      0.675,
+      0.066,
+      -0.042,
+      -2.24
+     ]
+    ]
+   },
+   "3": {
+    "silhouette": 0.517,
+    "best_kappa_with_switch_flag": 0.481,
+    "flag_rate_in_it": 0.947,
+    "its_share": 0.168,
+    "mean_command_per_cluster": [
+     [
+      -0.069,
+      -0.193,
+      0.447,
+      0.083,
+      -0.001,
+      0.161
+     ],
+     [
+      -0.111,
+      -0.19,
+      0.68,
+      0.057,
+      -0.047,
+      -2.263
+     ],
+     [
+      -0.111,
+      -0.175,
+      0.643,
+      0.054,
+      -0.028,
+      2.285
+     ]
+    ]
+   },
+   "4": {
+    "silhouette": 0.487,
+    "best_kappa_with_switch_flag": 0.366,
+    "flag_rate_in_it": 0.926,
+    "its_share": 0.13,
+    "mean_command_per_cluster": [
+     [
+      -0.069,
+      -0.191,
+      0.446,
+      0.077,
+      -0.005,
+      0.111
+     ],
+     [
+      -0.111,
+      -0.19,
+      0.68,
+      0.057,
+      -0.047,
+      -2.265
+     ],
+     [
+      -0.075,
+      -0.202,
+      0.481,
+      0.13,
+      0.047,
+      1.162
+     ],
+     [
+      -0.126,
+      -0.164,
+      0.706,
+      0.023,
+      -0.073,
+      2.453
+     ]
+    ]
+   },
+   "5": {
+    "silhouette": 0.506,
+    "best_kappa_with_switch_flag": 0.366,
+    "flag_rate_in_it": 0.926,
+    "its_share": 0.13,
+    "mean_command_per_cluster": [
+     [
+      -0.094,
+      -0.19,
+      0.635,
+      0.095,
+      -0.014,
+      1.333
+     ],
+     [
+      -0.075,
+      -0.202,
+      0.482,
+      0.131,
+      0.047,
+      1.167
+     ],
+     [
+      -0.069,
+      -0.191,
+      0.442,
+      0.077,
+      -0.005,
+      0.097
+     ],
+     [
+      -0.111,
+      -0.19,
+      0.68,
+      0.057,
+      -0.047,
+      -2.265
+     ],
+     [
+      -0.145,
+      -0.147,
+      0.735,
+      -0.033,
+      -0.114,
+      2.987
+     ]
+    ]
+   },
+   "6": {
+    "silhouette": 0.515,
+    "best_kappa_with_switch_flag": 0.366,
+    "flag_rate_in_it": 0.926,
+    "its_share": 0.13,
+    "mean_command_per_cluster": [
+     [
+      -0.113,
+      -0.192,
+      0.659,
+      0.054,
+      -0.039,
+      -2.675
+     ],
+     [
+      -0.069,
+      -0.191,
+      0.44,
+      0.076,
+      -0.005,
+      0.107
+     ],
+     [
+      -0.075,
+      -0.202,
+      0.482,
+      0.131,
+      0.047,
+      1.168
+     ],
+     [
+      -0.097,
+      -0.196,
+      0.668,
+      0.092,
+      -0.033,
+      -1.396
+     ],
+     [
+      -0.094,
+      -0.19,
+      0.635,
+      0.095,
+      -0.014,
+      1.333
+     ],
+     [
+      -0.145,
+      -0.147,
+      0.735,
+      -0.033,
+      -0.114,
+      2.987
+     ]
+    ]
+   }
+  },
+  "k_by_silhouette": 2,
+  "kappa_at_that_k": 0.147
+ },
+ "all_decisions": {
+  "candidates": 158960,
+  "switch_flag_share": 0.213,
+  "by_k": {
+   "2": {
+    "silhouette": 0.438,
+    "best_kappa_with_switch_flag": 0.314,
+    "flag_rate_in_it": 0.483,
+    "its_share": 0.185
+   },
+   "3": {
+    "silhouette": 0.499,
+    "best_kappa_with_switch_flag": 0.307,
+    "flag_rate_in_it": 0.478,
+    "its_share": 0.184
+   },
+   "4": {
+    "silhouette": 0.479,
+    "best_kappa_with_switch_flag": 0.3,
+    "flag_rate_in_it": 0.474,
+    "its_share": 0.182
+   },
+   "5": {
+    "silhouette": 0.463,
+    "best_kappa_with_switch_flag": 0.225,
+    "flag_rate_in_it": 0.54,
+    "its_share": 0.091
+   },
+   "6": {
+    "silhouette": 0.468,
+    "best_kappa_with_switch_flag": 0.225,
+    "flag_rate_in_it": 0.54,
+    "its_share": 0.091
+   }
+  },
+  "k_by_silhouette": 3,
+  "kappa_at_that_k": 0.307
+ },
+ "S1": false,
+ "verdict": "NOT_SHOWN"
+}

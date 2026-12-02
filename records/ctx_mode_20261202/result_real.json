@@ -1,0 +1,85 @@
+{
+ "study": "ctx_mode_20261202 REAL",
+ "robot_command_sent": false,
+ "runs_used": 39,
+ "context_decisions": 41,
+ "runs_with_context": 16,
+ "failed_runs_with_context": 6,
+ "frame_check": {
+  "n": 1815,
+  "corr_plan_y_vs_measured_dy": 0.618,
+  "judgeable": true
+ },
+ "R1": {
+  "candidates": 656,
+  "lift_share": 0.16,
+  "recovery_share": 0.351,
+  "lift_rate_in_recovery": 0.383,
+  "kappa": 0.392,
+  "kappa_by_correct_side": {
+   "+y": 0.392
+  },
+  "pass": false
+ },
+ "R2": {
+  "recovery_candidates": 230,
+  "sub_shares": [
+   0.791,
+   0.209
+  ],
+  "toward_median_cross": 3.317,
+  "toward_median_other": 0.811,
+  "auc": 0.745,
+  "lift_rate_cross": 0.0,
+  "lift_rate_other": 0.484,
+  "judgeable": true,
+  "pass": false
+ },
+ "map": {
+  "accuracy_3class": 0.896,
+  "accuracy_recovery": 0.954,
+  "ok": true
+ },
+ "R3": {
+  "chosen_not_recovery": {
+   "crossed": 5,
+   "returned": 4,
+   "stayed": 5,
+   "none": 0
+  },
+  "chosen_come_back": {
+   "crossed": 11,
+   "returned": 9,
+   "stayed": 3,
+   "none": 2
+  },
+  "chosen_cross": {
+   "crossed": 0,
+   "returned": 0,
+   "stayed": 2,
+   "none": 0
+  },
+  "crossed_rate_cross": null,
+  "crossed_rate_come_back": 0.55,
+  "cross_candidate_present_when_come_back_chosen": 0.2,
+  "n_come_back_chosen": 25,
+  "pass": false
+ },
+ "chosen_mix_at_context": {
+  "failed_runs": {
+   "runs": 6,
+   "decisions": 22,
+   "not_recovery": 0.318,
+   "come_back": 0.591,
+   "cross": 0.091
+  },
+  "successful_runs": {
+   "runs": 10,
+   "decisions": 19,
+   "not_recovery": 0.368,
+   "come_back": 0.632,
+   "cross": 0.0
+  }
+ },
+ "verdict": "NOT_SHOWN"
+}
