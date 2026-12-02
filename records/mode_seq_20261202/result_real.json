@@ -1,0 +1,127 @@
+{
+ "study": "mode_seq_20261202 REAL",
+ "robot_command_sent": false,
+ "runs": 158,
+ "runs_not_aligned": 0,
+ "runs_without_correct": 0,
+ "frame_check_corr": 0.59,
+ "decisions_by_phase": {
+  "A": 3161,
+  "W": 2014,
+  "L": 1259,
+  "C": 1253,
+  "O": 233,
+  "X": 0
+ },
+ "k3": {
+  "U1_kappa_W": 0.452,
+  "W": {
+   "decisions": 768,
+   "R_share": 0.434,
+   "lift_share": 0.219,
+   "lift_rate_in_R": 0.46
+  },
+  "U2_D_share_A": 0.504,
+  "A": {
+   "decisions": 1498,
+   "lift_share": 0.18
+  },
+  "L": {
+   "decisions": 619,
+   "R_share": 0.441,
+   "toward_median_R": 1.198,
+   "toward_median_D": 1.528,
+   "vertical_median_R": -0.017,
+   "vertical_median_D": -0.009
+  },
+  "U3_auc_toward_L": 0.45,
+  "U3_vertical_ok": false,
+  "L_over_wrong_socket": {
+   "decisions": 318,
+   "R_share": 0.389,
+   "toward_median_R": 1.969,
+   "toward_median_D": 2.497,
+   "down_share_in_D": 0.325,
+   "down_share_in_R": 0.286
+  },
+  "L_past_midpoint": {
+   "decisions": 301,
+   "R_share": 0.496,
+   "toward_median_R": 0.711,
+   "toward_median_D": 1.297,
+   "down_share_in_D": 0.769,
+   "down_share_in_R": 0.765
+  },
+  "by_side": {
+   "+y": {
+    "U1": 0.523,
+    "U2": 0.498
+   },
+   "-y": {
+    "U1": 0.399,
+    "U2": 0.508
+   }
+  },
+  "pass": {
+   "U1": false,
+   "U2": false,
+   "U3": false
+  }
+ },
+ "k2_reported": {
+  "U1_kappa_W": 0.444,
+  "W": {
+   "decisions": 768,
+   "R_share": 0.491,
+   "lift_share": 0.219,
+   "lift_rate_in_R": 0.443
+  },
+  "U2_D_share_A": 0.292,
+  "A": {
+   "decisions": 1498,
+   "lift_share": 0.18
+  },
+  "L": {
+   "decisions": 619,
+   "R_share": 0.893,
+   "toward_median_R": 1.608,
+   "toward_median_D": 0.465,
+   "vertical_median_R": 0.007,
+   "vertical_median_D": -0.096
+  },
+  "U3_auc_toward_L": 0.658,
+  "U3_vertical_ok": true,
+  "L_over_wrong_socket": {
+   "decisions": 318,
+   "R_share": 0.945,
+   "toward_median_R": 2.418,
+   "toward_median_D": -0.93,
+   "down_share_in_D": 0.911,
+   "down_share_in_R": 0.275
+  },
+  "L_past_midpoint": {
+   "decisions": 301,
+   "R_share": 0.839,
+   "toward_median_R": 1.199,
+   "toward_median_D": 0.708,
+   "down_share_in_D": 0.975,
+   "down_share_in_R": 0.727
+  },
+  "by_side": {
+   "+y": {
+    "U1": 0.547,
+    "U2": 0.329
+   },
+   "-y": {
+    "U1": 0.378,
+    "U2": 0.268
+   }
+  },
+  "pass": {
+   "U1": false,
+   "U2": false,
+   "U3": false
+  }
+ },
+ "verdict": "NOT_SHOWN"
+}

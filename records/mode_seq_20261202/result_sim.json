@@ -1,0 +1,57 @@
+{
+ "study": "mode_seq_20261202 SIM",
+ "robot_command_sent": false,
+ "clusters": [
+  {
+   "share": 0.792,
+   "mean_rotation_command": 0.157,
+   "mean_command": [
+    -0.07,
+    -0.192,
+    0.448,
+    0.079,
+    -0.002,
+    0.157
+   ],
+   "is_N": true
+  },
+  {
+   "share": 0.166,
+   "mean_rotation_command": 2.36,
+   "mean_command": [
+    -0.116,
+    -0.169,
+    0.657,
+    0.034,
+    -0.042,
+    2.36
+   ],
+   "is_N": false
+  },
+  {
+   "share": 0.043,
+   "mean_rotation_command": -2.301,
+   "mean_command": [
+    -0.113,
+    -0.187,
+    0.69,
+    0.044,
+    -0.046,
+    -2.301
+   ],
+   "is_N": false
+  }
+ ],
+ "exits": {
+  "n": 685,
+  "chosen_ROT": 473,
+  "chosen_N": 212,
+  "ins150_ROT": 0.406,
+  "ins150_N": 0.613,
+  "last_and_success_ROT": 0.112,
+  "last_and_success_N": 0.392,
+  "ROT_candidate_present_when_N_chosen": 0.028
+ },
+ "T1": false,
+ "verdict": "NOT_SHOWN"
+}
