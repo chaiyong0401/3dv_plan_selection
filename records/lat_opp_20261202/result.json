@@ -1,0 +1,298 @@
+{
+ "study": "lat_opp_20261202",
+ "robot_command_sent": false,
+ "sim": {
+  "decisions": 12617,
+  "moving": {
+   "OPP": {
+    "decisions": 7500,
+    "flagged_share": 0.474,
+    "none_flagged": 0.0,
+    "executed_flagged": 3037,
+    "executed_flagged_rate": 0.405,
+    "ins_flagged": 0.442,
+    "ins_other": 0.419
+   },
+   "FAR4": {
+    "decisions": 7500,
+    "flagged_share": 0.25,
+    "none_flagged": 0.0,
+    "executed_flagged": 2164,
+    "executed_flagged_rate": 0.289,
+    "ins_flagged": 0.441,
+    "ins_other": 0.423
+   },
+   "own": {
+    "decisions": 7500,
+    "flagged_share": 0.167,
+    "none_flagged": 0.681,
+    "executed_flagged": 975,
+    "executed_flagged_rate": 0.13,
+    "ins_flagged": 0.347,
+    "ins_other": 0.44
+   }
+  },
+  "open": {
+   "OPP": {
+    "decisions": 3975,
+    "flagged_share": 0.492,
+    "none_flagged": 0.0,
+    "executed_flagged": 1397,
+    "executed_flagged_rate": 0.351,
+    "ins_flagged": 0.267,
+    "ins_other": 0.173
+   },
+   "FAR4": {
+    "decisions": 3975,
+    "flagged_share": 0.25,
+    "none_flagged": 0.0,
+    "executed_flagged": 1273,
+    "executed_flagged_rate": 0.32,
+    "ins_flagged": 0.26,
+    "ins_other": 0.181
+   },
+   "own": {
+    "decisions": 3975,
+    "flagged_share": 0.186,
+    "none_flagged": 0.492,
+    "executed_flagged": 1121,
+    "executed_flagged_rate": 0.282,
+    "ins_flagged": 0.439,
+    "ins_other": 0.115
+   }
+  },
+  "versus_own_open": {
+   "OPP": {
+    "kappa": 0.091,
+    "own_share": 0.186,
+    "own_recall": 0.613
+   },
+   "FAR4": {
+    "kappa": 0.177,
+    "own_share": 0.186,
+    "own_recall": 0.414
+   }
+  },
+  "versus_own_moving": {
+   "OPP": {
+    "kappa": 0.094,
+    "own_share": 0.167,
+    "own_recall": 0.611
+   },
+   "FAR4": {
+    "kappa": 0.094,
+    "own_share": 0.167,
+    "own_recall": 0.344
+   }
+  },
+  "pass": {
+   "OPP": {
+    "S3": false,
+    "S4": false
+   },
+   "FAR4": {
+    "S3": false,
+    "S4": false
+   },
+   "own": {
+    "S3": true,
+    "S4": false
+   }
+  }
+ },
+ "real": {
+  "decisions": 7920,
+  "runs": 158,
+  "bridge": {
+   "r2": 0.999,
+   "kappa_true_vs_mapped": {
+    "OPP": 0.986,
+    "FAR4": 0.982
+   }
+  },
+  "moving": {
+   "OPP": {
+    "decisions": 5193,
+    "flagged_share": 0.513,
+    "none_flagged": 0.0,
+    "executed_flagged": 2317,
+    "executed_flagged_rate": 0.446,
+    "ins_flagged": 0.473,
+    "ins_other": 0.43
+   },
+   "FAR4": {
+    "decisions": 5193,
+    "flagged_share": 0.25,
+    "none_flagged": 0.0,
+    "executed_flagged": 1115,
+    "executed_flagged_rate": 0.215,
+    "ins_flagged": 0.458,
+    "ins_other": 0.446
+   },
+   "own": {
+    "decisions": 5193,
+    "flagged_share": 0.123,
+    "none_flagged": 0.679,
+    "executed_flagged": 6,
+    "executed_flagged_rate": 0.001,
+    "ins_flagged": 0.667,
+    "ins_other": 0.449
+   }
+  },
+  "open": {
+   "OPP": {
+    "decisions": 1058,
+    "flagged_share": 0.499,
+    "none_flagged": 0.0,
+    "executed_flagged": 515,
+    "executed_flagged_rate": 0.487,
+    "ins_flagged": 0.159,
+    "ins_other": 0.118
+   },
+   "FAR4": {
+    "decisions": 1058,
+    "flagged_share": 0.25,
+    "none_flagged": 0.0,
+    "executed_flagged": 287,
+    "executed_flagged_rate": 0.271,
+    "ins_flagged": 0.167,
+    "ins_other": 0.127
+   },
+   "own": {
+    "decisions": 1058,
+    "flagged_share": 0.162,
+    "none_flagged": 0.491,
+    "executed_flagged": 171,
+    "executed_flagged_rate": 0.162,
+    "ins_flagged": 0.263,
+    "ins_other": 0.114
+   }
+  },
+  "versus_own_open": {
+   "OPP": {
+    "kappa": 0.149,
+    "own_share": 0.162,
+    "own_recall": 0.729
+   },
+   "FAR4": {
+    "kappa": 0.158,
+    "own_share": 0.162,
+    "own_recall": 0.411
+   }
+  },
+  "regen_open_wrong_low": {
+   "OPP": {
+    "decisions": 659,
+    "flagged_share": 0.498,
+    "lift_share": 0.126,
+    "lift_recall": 0.748,
+    "lift_rate_flagged": 0.189,
+    "lift_rate_unflagged": 0.063
+   },
+   "FAR4": {
+    "decisions": 659,
+    "flagged_share": 0.25,
+    "lift_share": 0.126,
+    "lift_recall": 0.466,
+    "lift_rate_flagged": 0.235,
+    "lift_rate_unflagged": 0.09
+   }
+  },
+  "regen_moving": {
+   "OPP": {
+    "decisions": 5193,
+    "flagged_share": 0.505,
+    "lift_share": 0.187,
+    "lift_recall": 0.525,
+    "lift_rate_flagged": 0.194,
+    "lift_rate_unflagged": 0.179
+   },
+   "FAR4": {
+    "decisions": 5193,
+    "flagged_share": 0.25,
+    "lift_share": 0.187,
+    "lift_recall": 0.287,
+    "lift_rate_flagged": 0.215,
+    "lift_rate_unflagged": 0.178
+   }
+  },
+  "regen_first_descent": {
+   "OPP": {
+    "decisions": 3161,
+    "flagged_share": 0.504,
+    "lift_share": 0.198,
+    "lift_recall": 0.659,
+    "lift_rate_flagged": 0.259,
+    "lift_rate_unflagged": 0.136
+   },
+   "FAR4": {
+    "decisions": 3161,
+    "flagged_share": 0.25,
+    "lift_share": 0.198,
+    "lift_recall": 0.352,
+    "lift_rate_flagged": 0.279,
+    "lift_rate_unflagged": 0.171
+   }
+  },
+  "heldout_wrong_gate_open": {
+   "on": {
+    "aligned": true,
+    "runs": 13,
+    "OPP": {
+     "decisions": 43,
+     "flagged_share": 0.52,
+     "lift_share": 0.217,
+     "lift_recall": 0.698,
+     "lift_rate_flagged": 0.291,
+     "lift_rate_unflagged": 0.136
+    },
+    "FAR4": {
+     "decisions": 43,
+     "flagged_share": 0.25,
+     "lift_share": 0.217,
+     "lift_recall": 0.289,
+     "lift_rate_flagged": 0.25,
+     "lift_rate_unflagged": 0.205
+    }
+   },
+   "off": {
+    "aligned": true,
+    "runs": 11,
+    "OPP": {
+     "decisions": 460,
+     "flagged_share": 0.533,
+     "lift_share": 0.02,
+     "lift_recall": 0.597,
+     "lift_rate_flagged": 0.022,
+     "lift_rate_unflagged": 0.017
+    },
+    "FAR4": {
+     "decisions": 460,
+     "flagged_share": 0.25,
+     "lift_share": 0.02,
+     "lift_recall": 0.396,
+     "lift_rate_flagged": 0.031,
+     "lift_rate_unflagged": 0.016
+    }
+   }
+  },
+  "pass": {
+   "OPP": {
+    "J": true,
+    "R2": true,
+    "R3": false
+   },
+   "FAR4": {
+    "J": true,
+    "R2": false,
+    "R3": false
+   },
+   "own": {
+    "J": true,
+    "R3": true
+   }
+  }
+ },
+ "verdict_primary_OPP": "NOT_SHOWN",
+ "secondary_FAR4": "NOT_SHOWN"
+}

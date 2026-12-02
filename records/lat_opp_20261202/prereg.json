@@ -1,0 +1,36 @@
+{
+ "study": "lat_opp_20261202",
+ "frozen_before_execution": true,
+ "robot_command_sent": false,
+ "origin": "user question 2026-12-02: when the stall rule opens, can the switch candidates be defined as the candidates on the opposite side of the stalled plan in the latent, the way the current rule uses the previous command / travelled path",
+ "question": "Does a label-free, latent-relative switch definition (reference = the latent of the plan chosen at the previous decision) mark the candidates that leave, in both tasks, and does it keep the executed plan while the robot is moving?",
+ "data": {
+  "sim": "keyed USB, Q400B records already on the 5090 (~/mcy/data/sim_usb_4070_20261201, 24 files, 600 episodes); recorded candidate latents; CPU",
+  "real": "cached regenerated candidate latents (lat_cache_20261202: collect 158 runs random selection; heldout residual on / off, wrong socket) + run files; CPU. No new data, no GPU, no robot."
+ },
+ "definitions": {
+  "OPP (primary)": "candidate i is a switch candidate when cos(z_i - m, z_prev - m) < 0, m = mean latent of the 16 candidates of this decision, z_prev = latent of the plan chosen at the previous decision",
+  "FAR4 (secondary)": "the 4 of 16 candidates with the largest latent distance to z_prev",
+  "own (reference)": "the rule recorded in the run (sim: command distance > 1.0; real: back2)",
+  "real bridge": "z_prev and the recorded (executed) candidates exist only as 144-number plans; a ridge map plan -> latent (standardised input, alpha 1) is fit on the regenerated collection candidates. Regenerated candidates use their true latent."
+ },
+ "phases": "moving = no stall count and gate closed; open = gate open (stall twice in a row). Sim insertion window 150 steps, real 300 steps (as lat_dict_20261202).",
+ "criteria_primary_OPP": {
+  "J_real_bridge": "run-grouped 5-fold: kappa between OPP flags from true latents and from mapped latents of the same regenerated candidates >= 0.70; else R3 is unjudgeable",
+  "R2_real_leave": "collection decisions with gate open, low, at the wrong socket: share of lifting candidates that are flagged >= 0.70 AND lift rate among flagged >= 2 x lift rate among unflagged",
+  "R3_real_outcome": "collection, gate open: executions of a flagged candidate >= 15 and insertion within 300 steps after a flagged execution >= 2 x after an unflagged one",
+  "S3_sim_outcome": "sim, gate open: executions of a flagged candidate >= 15 and insertion within 150 steps >= 2 x after an unflagged one",
+  "S4_sim_moving": "sim, moving: the executed candidate is flagged in <= 10 % of decisions (the definition would not have removed what was actually executed)"
+ },
+ "reported_only": [
+  "kappa and recall against the own flag at open decisions, both tasks",
+  "flagged share while moving and while open, both tasks",
+  "real moving decisions: share of lifting candidates flagged; real first descent (phase A) the same",
+  "real heldout wrong socket, gate open: lift rate among flagged, residual on vs off",
+  "own flag through the same tables",
+  "FAR4 through the same criteria (secondary, not the verdict)"
+ ],
+ "verdict": "LATENT_RELATIVE_OK if R2, R3 (judgeable), S3, S4 all pass for OPP; otherwise NOT_SHOWN. Thresholds are not changed after the result.",
+ "prediction_by_assistant": {"J": "pass", "R2": "pass", "R3": "fail", "S3": "fail", "S4": "fail (OPP flags close to half of the candidates, so the executed one is often flagged)", "verdict": "NOT_SHOWN for OPP; FAR4 expected closer on S4"},
+ "next_if_ok": "closed-loop comparison is a separate decision (sim needs the GPU, robot needs approval in person)"
+}
