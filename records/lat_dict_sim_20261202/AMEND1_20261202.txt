@@ -1,0 +1,6 @@
+AMEND1 (2026-12-02 10:40, before any closed-loop result): the smoke run failed at server start.
+Server log: "RuntimeError: CUDA error: CUDA-capable device(s) is/are busy or unavailable" while loading the AT (before any use of the dictionary code).
+Kernel log 10:24:47: NVRM Xid 62 (pid unknown) followed by Xid 45 (pid 531553, python). Xid count before the run was 0.
+Reading: GPU fault on this computer (4070), not the new code. No simulation step was executed, nothing was scored.
+By the study rules a boot with an Xid is not used: job.sh refuses to start (FAIL_XID) until the computer is rebooted.
+Next: reboot by the user, then the same smoke run again with the user's go-ahead; no file of the study is changed (frozen.sha256 unchanged).
