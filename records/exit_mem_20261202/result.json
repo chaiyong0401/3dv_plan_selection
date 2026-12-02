@@ -1,0 +1,154 @@
+{
+ "study": "exit_mem_20261202",
+ "robot_command_sent": false,
+ "tau": 1.921,
+ "tau_pairs": 6429,
+ "continuation_dist_median": 0.713,
+ "Q400B_flip": {
+  "fail": {
+   "episodes": 92,
+   "exits_0": 10,
+   "exits_1": 4,
+   "exits_2plus": 78,
+   "exits_median": 4.0,
+   "pairs": 299,
+   "repeat_share": 0.415,
+   "pair_dist_median": 2.151,
+   "repeat_pairs": 124,
+   "novel_candidate_existed_at_repeat": 0.169
+  },
+  "succ": {
+   "episodes": 205,
+   "exits_0": 0,
+   "exits_1": 29,
+   "exits_2plus": 176,
+   "exits_median": 3.0,
+   "pairs": 441,
+   "repeat_share": 0.512,
+   "pair_dist_median": 1.892,
+   "repeat_pairs": 226,
+   "novel_candidate_existed_at_repeat": 0.119
+  },
+  "later_exits": {
+   "n": 740,
+   "chosen_novel": 350,
+   "chosen_repeat": 390,
+   "worked_when_novel": 0.151,
+   "worked_when_repeat": 0.315,
+   "novel_candidate_existed": 0.546
+  },
+  "auc_pair_dist_fail_vs_succ": 0.591
+ },
+ "Q400B_all": {
+  "fail": {
+   "episodes": 118,
+   "exits_0": 22,
+   "exits_1": 7,
+   "exits_2plus": 89,
+   "exits_median": 4.0,
+   "pairs": 360,
+   "repeat_share": 0.444,
+   "pair_dist_median": 2.032,
+   "repeat_pairs": 160,
+   "novel_candidate_existed_at_repeat": 0.181
+  },
+  "succ": {
+   "episodes": 482,
+   "exits_0": 266,
+   "exits_1": 32,
+   "exits_2plus": 184,
+   "exits_median": 0.0,
+   "pairs": 459,
+   "repeat_share": 0.51,
+   "pair_dist_median": 1.897,
+   "repeat_pairs": 234,
+   "novel_candidate_existed_at_repeat": 0.12
+  },
+  "later_exits": {
+   "n": 819,
+   "chosen_novel": 380,
+   "chosen_repeat": 439,
+   "worked_when_novel": 0.15,
+   "worked_when_repeat": 0.289,
+   "novel_candidate_existed": 0.542
+  },
+  "auc_pair_dist_fail_vs_succ": 0.562
+ },
+ "Q400B_nonflip": {
+  "fail": {
+   "episodes": 26,
+   "exits_0": 12,
+   "exits_1": 3,
+   "exits_2plus": 11,
+   "exits_median": 1.0,
+   "pairs": 61,
+   "repeat_share": 0.59,
+   "pair_dist_median": 1.431,
+   "repeat_pairs": 36,
+   "novel_candidate_existed_at_repeat": 0.222
+  },
+  "succ": {
+   "episodes": 277,
+   "exits_0": 266,
+   "exits_1": 3,
+   "exits_2plus": 8,
+   "exits_median": 0.0,
+   "pairs": 18,
+   "repeat_share": 0.444,
+   "pair_dist_median": 2.155,
+   "repeat_pairs": 8,
+   "novel_candidate_existed_at_repeat": 0.125
+  },
+  "later_exits": {
+   "n": 79,
+   "chosen_novel": 30,
+   "chosen_repeat": 49,
+   "worked_when_novel": 0.133,
+   "worked_when_repeat": 0.082,
+   "novel_candidate_existed": 0.506
+  },
+  "auc_pair_dist_fail_vs_succ": 0.411
+ },
+ "DICT_flip_secondary": {
+  "fail": {
+   "episodes": 113,
+   "exits_0": 10,
+   "exits_1": 14,
+   "exits_2plus": 89,
+   "exits_median": 2.0,
+   "pairs": 217,
+   "repeat_share": 0.59,
+   "pair_dist_median": 1.708,
+   "repeat_pairs": 128,
+   "novel_candidate_existed_at_repeat": 0.172
+  },
+  "succ": {
+   "episodes": 184,
+   "exits_0": 0,
+   "exits_1": 41,
+   "exits_2plus": 143,
+   "exits_median": 2.0,
+   "pairs": 225,
+   "repeat_share": 0.364,
+   "pair_dist_median": 2.076,
+   "repeat_pairs": 82,
+   "novel_candidate_existed_at_repeat": 0.159
+  },
+  "later_exits": {
+   "n": 442,
+   "chosen_novel": 190,
+   "chosen_repeat": 252,
+   "worked_when_novel": 0.442,
+   "worked_when_repeat": 0.234,
+   "novel_candidate_existed": 0.516
+  },
+  "auc_pair_dist_fail_vs_succ": 0.375
+ },
+ "verdict": {
+  "P1": false,
+  "P2": false,
+  "P3_secondary": false,
+  "coverage_2plus": 0.848,
+  "verdict": "NOT_SHOWN"
+ }
+}

@@ -1,0 +1,22 @@
+{"study": "exit_mem_20261202", "frozen_before_execution": true, "robot_command_sent": false, "kind": "offline, CPU, existing records only",
+ "question": "Do failed episodes repeat the same exit (switch plan chosen while the stall gate is open) in latent space, while a different exit candidate was available?",
+ "data": "5090 lat_dict_sim_20261202/eval, arm Q400B, seeds 20260921-23 x 8 cohorts x 25 envs = 600 episodes; primary subset = flip episodes (297). DICT arm reported as secondary only.",
+ "definitions": {
+  "decision": "server record rows with step < first success step (all rows if never success)",
+  "open": "evid_perm > 0.5 at that decision",
+  "exit_event": "open and dist[chosen] > 1.0 (a switch candidate was chosen)",
+  "exit_latent": "cand_latents[decision, chosen, env] (128-d)",
+  "tau": "90th percentile of L2 distance between the chosen latents of consecutive decisions where the later decision is not open and its chosen candidate has dist <= 1.0, pooled over successful Q400B episodes (same-mode scale; no hand-set number)",
+  "repeat_pair": "consecutive exit events of one episode with latent distance < tau",
+  "novel_candidate": "switch candidate (dist > 1.0) whose min latent distance to all earlier exit latents of the episode >= tau",
+  "exit_worked": "no later exit event in the episode and the episode succeeded"},
+ "criteria": {
+  "P1": "repeat share over consecutive exit pairs: failed flip episodes >= 0.30 and >= 1.5 x successful flip episodes",
+  "P2": "at the later event of repeat pairs in failed flip episodes, a novel_candidate existed in >= 0.50 of them",
+  "P3_secondary": "over exit events with at least one earlier exit (flip episodes): exit_worked rate when the chosen exit is novel minus when it is a repeat >= +0.10",
+  "coverage_reported": "share of failed flip episodes with 0 / 1 / >=2 exit events; if >=2 is under 0.30 the idea can help few failures (stated with the verdict)",
+  "scale_free_secondary": "AUC of consecutive-exit latent distance, failed vs successful flip episodes (below 0.5 = failures closer)"},
+ "verdict": "SUPPORTED if P1 and P2; otherwise NOT_SHOWN. No threshold is changed after seeing results.",
+ "prediction_by_assistant": "SUPPORTED (P1, P2 pass; P3 pass; >=2 exits in at least half of the failed flip episodes). Confidence low.",
+ "next_if_supported": "same counts on the real robot runs (needs candidate regeneration on the 5090 GPU), then propose a closed-loop arm to the user",
+ "next_if_not": "report; no closed-loop arm on this basis"}
