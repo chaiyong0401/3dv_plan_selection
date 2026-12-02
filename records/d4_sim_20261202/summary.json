@@ -1,0 +1,118 @@
+{
+ "study": "d4_sim_20261202",
+ "computer": "5090",
+ "robot_command_sent": false,
+ "D4": {
+  "n": 600,
+  "success": 457,
+  "success_rate": 0.7617,
+  "time_success_only_s": 13.58
+ },
+ "Q400B": {
+  "n": 600,
+  "success": 482,
+  "success_rate": 0.8033,
+  "time_success_only_s": 14.01
+ },
+ "per_seed": {
+  "20260921": {
+   "D4": {
+    "n": 200,
+    "success": 161,
+    "success_rate": 0.805,
+    "time_success_only_s": 13.81
+   },
+   "Q400B": {
+    "n": 200,
+    "success": 164,
+    "success_rate": 0.82,
+    "time_success_only_s": 14.32
+   }
+  },
+  "20260922": {
+   "D4": {
+    "n": 200,
+    "success": 146,
+    "success_rate": 0.73,
+    "time_success_only_s": 13.58
+   },
+   "Q400B": {
+    "n": 200,
+    "success": 163,
+    "success_rate": 0.815,
+    "time_success_only_s": 14.22
+   }
+  },
+  "20260923": {
+   "D4": {
+    "n": 200,
+    "success": 150,
+    "success_rate": 0.75,
+    "time_success_only_s": 13.33
+   },
+   "Q400B": {
+    "n": 200,
+    "success": 155,
+    "success_rate": 0.775,
+    "time_success_only_s": 13.45
+   }
+  }
+ },
+ "flip": {
+  "D4": {
+   "n": 297,
+   "success": 195,
+   "success_rate": 0.6566,
+   "time_success_only_s": 20.67
+  },
+  "Q400B": {
+   "n": 297,
+   "success": 205,
+   "success_rate": 0.6902,
+   "time_success_only_s": 21.64
+  }
+ },
+ "nonflip": {
+  "D4": {
+   "n": 303,
+   "success": 262,
+   "success_rate": 0.8647,
+   "time_success_only_s": 8.3
+  },
+  "Q400B": {
+   "n": 303,
+   "success": 277,
+   "success_rate": 0.9142,
+   "time_success_only_s": 8.36
+  }
+ },
+ "success_D4_minus_Q400B": [
+  -0.0417,
+  -0.0667,
+  -0.0166
+ ],
+ "both_success_episodes": 437,
+ "time_both_success_s": {
+  "D4": 13.09,
+  "Q400B": 13.18,
+  "diff": [
+   -0.0964,
+   -0.3843,
+   0.2054
+  ],
+  "limit_10pct": 1.32
+ },
+ "mask": {
+  "D4": {
+   "evid_sup": 0.0178,
+   "flagged_by_d4": 0.0289,
+   "flagged_by_distance": 0.0908
+  },
+  "Q400B": {
+   "evid_sup": 0.032,
+   "flagged_by_d4": 0.0319,
+   "flagged_by_distance": 0.0815
+  }
+ },
+ "verdict": "WORSE"
+}

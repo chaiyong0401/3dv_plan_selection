@@ -1,6 +1,6 @@
 # 작업 규약 (Claude Code용)
 
-세션 시작 시 `HANDOFF.md`, `REVIEW_20261119.md`, `REVIEW_20261202_coupling.md`만 읽는다. 세부가 필요할 때 `REAL_ROBOT_MS_PLAN.md`, `README.md`를 읽는다.
+세션 시작 시 `HANDOFF_20261203.md`, `HANDOFF.md`, `REVIEW_20261119.md`, `REVIEW_20261202_coupling.md`만 읽는다. 세부가 필요할 때 `REAL_ROBOT_MS_PLAN.md`, `README.md`를 읽는다.
 
 ## 연구 한 줄
 
