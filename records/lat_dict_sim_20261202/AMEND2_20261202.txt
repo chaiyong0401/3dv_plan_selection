@@ -1,0 +1,8 @@
+AMEND2 (2026-12-02 11:10, before any closed-loop result): the run moves to the 5090 computer (user instruction "5090에서 2번 돌려"; the 4070 GPU had Xid 62, AMEND1).
+Consequence: results of different computers are not compared episode by episode (GPU, driver and tactile simulation differ). Therefore
+ - BOTH arms run on the 5090: Q400B (rerun there) and DICT, seeds 20260921/22/23 x 8 cohorts x 25 envs, arms alternating within each seed.
+ - the paired comparison and the verdict (prereg.json, unchanged thresholds) use the 5090 Q400B as the baseline.
+ - sanity, reported and not part of the verdict: 5090 Q400B success vs the 4070 Q400B (475 / 600).
+Unchanged: dictionary (dict.npz, same hash), server code (same hash), Q, residual, stall rule, bridge script, seeds, cohorts, analysis definitions.
+Port: checkpoints, the USB task assets and the run scripts are copied to the 5090 without overwriting any existing file there; run_usb.sh / job.sh / analyze.py get 5090 paths only
+(copies named *_5090; their hashes are added to frozen_5090.sha256 before the smoke run). The smoke run on the 5090 covers both arms.

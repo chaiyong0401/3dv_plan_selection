@@ -1,0 +1,7 @@
+AMEND3 (2026-12-02 11:25, before any closed-loop result): first 5090 smoke attempt stopped at the bridge start (missing task config
+TacSLTaskInsertionMultiSocket.yaml). The 5090's simulator code tree is an older, different version (18 files missing, 13 different, e.g.
+plug tilt noise 8 deg vs 10 deg, gripper action handling). No simulation step ran; nothing scored.
+Change: the 4070 simulator code and assets (manifeel/manifeel without data, manifeel-isaacgymenvs) are copied as a whole to the 5090 under
+~/mcy/sim4070_20261202 and used through PYTHONPATH; the 5090's own trees are not modified. The IsaacGym TacSL package and diffusion_policy
+are identical on both computers (checksums). The conda environment and env.sh stay the 5090's (hardware settings).
+The earlier small-file placement into ~/mcy/manifeel (new files only, nothing overwritten) is left as is; checkpoints are read from there.
